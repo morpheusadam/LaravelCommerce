@@ -2,7 +2,9 @@
 
 LaravelCommerce is an online store application built on Laravel 11, with a customer storefront and an admin panel, for developers and agencies who need a customizable e-commerce codebase to start from.
 
-## Overview
+[![Stars](https://img.shields.io/github/stars/morpheusadam/LaravelCommerce?style=flat-square)](https://github.com/morpheusadam/LaravelCommerce/stargazers) [![License](https://img.shields.io/github/license/morpheusadam/LaravelCommerce?style=flat-square)](LICENSE) [![Last commit](https://img.shields.io/github/last-commit/morpheusadam/LaravelCommerce?style=flat-square)](https://github.com/morpheusadam/LaravelCommerce/commits) ![Laravel](https://img.shields.io/badge/Laravel-11-FF2D20?style=flat-square&logo=laravel&logoColor=white)
+
+## Why LaravelCommerce
 
 The application covers the retail workflow end to end: a product catalog with attributes (cost price, promo price, stock, size), cart, wishlist, coupons, product reviews, order tracking, and PDF invoice generation.
 
@@ -50,7 +52,7 @@ It also includes social login through Laravel Socialite (Facebook, Google, Twitt
 - MySQL
 - Node.js and npm for frontend assets
 
-## Installation
+## Quick start
 
 ```bash
 # 1. Clone the repository
