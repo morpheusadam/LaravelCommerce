@@ -129,7 +129,7 @@ MIT. See [`LICENSE`](LICENSE) for details.
 
 ## Author
 
-Morpheus Adam — [GitHub](https://github.com/morpheusadam) · [sam.zeonic.me](https://sam.zeonic.me) · morpheusadam95@gmail.com
+Morpheus Adam — [GitHub](https://github.com/morpheusadam) · [bineret.com](https://bineret.com) · morpheusadam95@gmail.com
 
 <!-- jala:footer:start -->
 ---
